@@ -24,3 +24,24 @@ MusicAPI.StartMegaSatanBossState(string|boolean start_jingle, string theme_inact
 ```
 MusicAPI.StartDogmaBossState(string|boolean intro_theme, theme_main, end_jingle)
 ```
+
+```
+MusicAPI.StartAngelBossState(string theme, string end_jingle)
+```
+Angel boss state only advances to the next phase if an angel statue effect is removed on the same frame. The state will instantly be cleared otherwise.
+
+```
+MusicAPI.StartUltraGreedBossState(string|boolean start_jingle, string theme_main, string end_jingle)
+```
+Waits for the room to clear instead of waiting for all bosses to die.
+
+```
+MusicAPI.StartMinibossState(string theme_main, string end_jingle)
+```
+
+```
+MusicAPI.StartAmbushState(string ambush_theme, string ambush_end_jingle, boolean start_instantly)
+```
+Sets MusicAPI to treat the current room like an ambush (challenge room).
+
+If start_instantly is false, MusicAPI waits for Room_IsAmbushActive before starting, otherwise the ambush music is started straight away.
