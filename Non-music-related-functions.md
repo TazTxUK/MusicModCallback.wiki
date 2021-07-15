@@ -1,5 +1,3 @@
-[Back to Home](/TazTxUK/MusicModCallback/wiki)
-
 These help MusicAPI figure out what track should be played, and can be used by anyone.
 
 ```
