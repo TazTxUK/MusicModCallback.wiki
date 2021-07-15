@@ -13,7 +13,7 @@ Access API functions either by using the `MusicAPI` global table, or by using `r
 * Adding multiple music IDs to one track
 * Getting the room/floor's intended track
 * Other track functions
-* State functions
+* [State functions](/TazTxUK/MusicModCallback/wiki/State-functions)
 * Legacy functions
 * [Non-music related functions](/TazTxUK/MusicModCallback/wiki/Non-music-related-functions)
 
