@@ -8,7 +8,7 @@ Access API functions either by using the `MusicAPI` global table, or by using `r
 * [How MusicAPI states work](/TazTxUK/MusicModCallback/wiki/How-MusicAPI-states-work)
 
 ### Name Reference
-* Track Names
+* [Track Names (Repentance)](/TazTxUK/MusicModCallback/wiki/Track-Names-(Repentance))
 * Flag Names
 
 ### Useful functions
