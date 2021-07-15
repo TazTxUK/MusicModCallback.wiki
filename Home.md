@@ -12,7 +12,7 @@
 * Adding multiple music IDs to one track
 * Getting the room/floor's intended track
 * Legacy functions (MMC)
-* Non-music related functions
+* [Non-music related functions](/TazTxUK/MusicModCallback/wiki/Non-music-related-functions)
 
 ### Callbacks
 * OnPlay
