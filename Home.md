@@ -5,13 +5,15 @@ Access API functions either by using the `MusicAPI` global table, or by using `r
 ### How it works (Reading these first might help with figuring out the API)
 * [The Music enum](/TazTxUK/MusicModCallback/wiki/The-Music-enum)
 * [How MusicAPI tracks work](/TazTxUK/MusicModCallback/wiki/How-MusicAPI-tracks-work)
-* How MusicAPI states work
+* [How MusicAPI states work](/TazTxUK/MusicModCallback/wiki/How-MusicAPI-states-work)
 
 ### Useful functions
 * Setting a custom jingle track, main track and end jingle for a boss
 * Adding custom music to special rooms
 * Adding multiple music IDs to one track
 * Getting the room/floor's intended track
+* Other track functions
+* State functions
 * Legacy functions
 * [Non-music related functions](/TazTxUK/MusicModCallback/wiki/Non-music-related-functions)
 
