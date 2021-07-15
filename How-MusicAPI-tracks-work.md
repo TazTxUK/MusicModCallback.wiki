@@ -1,6 +1,11 @@
 **Important:** It will be seen in the proceeding pages the terms **Track** and **Music ID**. Track refers to a MusicAPI Track data structure, while Music ID refers to the game's music IDs defined in the Music enum.
 
 ## Track
+The purpose of tracks:
+* To store more information about how a music ID should be played
+* To differentiate two game states that use the same music ID, such as Satan and Mega Satan
+* To offer the ability to add more music IDs to a track, allowing for more variety in jingles and room music. 
+
 A MusicAPI track is a table stored in MusicAPI.Tracks, with IDs such as `STAGE_CELLAR` or `BOSS_MOMS_HEART` that stores one or more Music IDs, a MusicAPI Flagset, a "persistence" value, and a fade speed. The API uses these tracks for certain game states. For example, when the player enters a treasure room, the `JINGLE_TREASURE_ROOM` and the stage tracks are put into the MusicAPI queue.
 
 In `tracks.lua`, `JINGLE_TREASURE_ROOM` is defined as follows:
