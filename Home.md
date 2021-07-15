@@ -1,24 +1,22 @@
 # MusicAPI V3 Function Reference
 
-Data structure (Read this first)
-The Music enum
-How MusicAPI tracks work
-How MusicAPI states work
+### How it works (Reading these might help with figuring out the API)
+* Data structure
+* The Music enum
+* How MusicAPI tracks work
+* How MusicAPI states work
 
+### Useful functions
 Setting a custom jingle track, main track and end jingle for a boss
-
 Adding custom music to special rooms
-
 Adding multiple music IDs to one track
-
-Useful functions
-
+Getting the room/floor's intended track
 Legacy functions (MMC)
 
-* Callbacks
-  * OnPlay
-  * OnTrack
-  * OnMusic
-  * Legacy
+### Callbacks
+* OnPlay
+* OnTrack
+* OnMusic
+* Legacy
 
 Non-music related functions
