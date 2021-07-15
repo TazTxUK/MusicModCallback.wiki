@@ -4,7 +4,7 @@ Access API functions either by using the `MusicAPI` global table, or by using `r
 
 ### How it works (Reading these might help with figuring out the API)
 * [The Music enum](/TazTxUK/MusicModCallback/wiki/The-Music-enum)
-* How MusicAPI tracks work
+* [How MusicAPI tracks work](/TazTxUK/MusicModCallback/wiki/How-MusicAPI-tracks-work)
 * How MusicAPI states work
 
 ### Useful functions
