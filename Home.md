@@ -9,7 +9,7 @@ Access API functions either by using the `MusicAPI` global table, or by using `r
 
 ### Name Reference
 * [Track Names (Repentance)](/TazTxUK/MusicModCallback/wiki/Track-Names-(Repentance))
-* [Flag Names](/TazTxUK/MusicModCallback/wiki/Track-Names-(Repentance))
+* [Flag Names (Repentance)](/TazTxUK/MusicModCallback/wiki/Track-Names-(Repentance))
 
 ### Useful functions
 * Setting a custom jingle track, main track and end jingle for a boss
