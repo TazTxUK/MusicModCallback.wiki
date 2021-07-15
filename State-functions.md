@@ -44,4 +44,14 @@ MusicAPI.StartAmbushState(string ambush_theme, string ambush_end_jingle, boolean
 ```
 Sets MusicAPI to treat the current room like an ambush (challenge room).
 
-If start_instantly is false, MusicAPI waits for Room_IsAmbushActive before starting, otherwise the ambush music is started straight away.
+If start_instantly is false or nil, MusicAPI waits for Room_IsAmbushActive before starting, otherwise the ambush music is started straight away.
+
+```
+MusicAPI.StartGreedState(string enemy_theme, string enemy_end_jingle, string boss_theme, string boss_end_jingle, string final_boss_theme, string calm)
+```
+`enemy_theme` is the music that plays while enemies are present. Can be nil for none. This is challenge music on The Shop stage.
+
+```
+MusicAPI.ClearState()
+```
+Clears MusicAPI's state. If used during a boss fight for example, the music will no longer dynamically change, and will remain the current track until a room change occurs.
