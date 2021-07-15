@@ -1,3 +1,5 @@
+You can request more specific tracks be added, message me on Discord, Taz#3511 or friend me on Steam.
+
 ## JINGLE
 | **Name**                        | **#IDs** | **Flags**                                                              | 
 |---------------------------------|----------|------------------------------------------------------------------------| 
