@@ -22,5 +22,5 @@ In `tracks.lua`, `JINGLE_TREASURE_ROOM` is defined as follows:
 * The `Persistence` key determines whether this track should not be overridden by other tracks in certain circumstances.
   * nil = the track will act like normal.
   * 1 = If another track is played while this jingle is playing (say the player enters another room), and said track is the same as the one already queued, then the jingle will continue.
-  * 2 = Any track that attempts to play while this jingle is playing will be queued after the jingle, rather than playing straight away.
+  * 2 = Any track that attempts to play while this jingle is playing will be queued after the jingle, rather than playing straight away. Used for the game start jingle.
 * The `FadeSpeed` key determines how quickly the music fades in. If no value is given, it is assumed to be 0.08. Giving a value of 1 or more means it does not fade, and rather plays at full volume instantly.
