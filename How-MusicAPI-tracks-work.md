@@ -35,3 +35,5 @@ To add your own track for use with MusicAPI, simply create a table like above (y
 ***
 
 When the game wants to put a track in the queue, it will look to see if it has a music ID. If it doesn't, it will fallback to another track (what it falls back on is situation dependent). If it does, it will run it through OnTrack callbacks, and then finally add it.
+
+Track names can be found [here](/TazTxUK/MusicModCallback/wiki/Track-Names-(Repentance)).
