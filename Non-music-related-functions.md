@@ -1,4 +1,3 @@
-# Non-music related functions
 These help MusicAPI figure out what track should be played, and can be used by anyone.
 
 ```
