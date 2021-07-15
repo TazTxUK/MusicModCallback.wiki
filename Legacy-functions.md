@@ -28,10 +28,3 @@ The function can:
 Any arguments given after the callback function are required track IDs. If any are given, then the music about to play must be one of the track IDs for the function to be called. (eg, you give all treasure room jingles as required track IDs, your function will only be called when one of these is about to play)
 
 Callbacks added first will take priority.
-If a callback does not return nil, no other callbacks will be run.
-
-Callbacks are guaranteed to be called at the beginning of each room, even if the music isn't supposed to change.
-
-**WARNING!**
-Mods that register with identical names are classed as the same mod by this script.
-Main menu music, cutscenes (excluding boss intro), and endings do not trigger callbacks.
