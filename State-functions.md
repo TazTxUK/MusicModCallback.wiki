@@ -1,6 +1,6 @@
 Functions for modifying `MusicAPI.State`. You should read [How MusicAPI states work](/TazTxUK/MusicModCallback/wiki/How-MusicAPI-states-work) if you haven't already.
 
-For all functions, any string argument may be omitted and a default will be used instead.
+**For all functions, any string argument may be omitted and a default will be used instead.**
 
 ***
 
@@ -14,5 +14,13 @@ Plays the boss theme when the room starts (after the cutscene) and plays the end
 Bosses have to be in the room, or else the state will jump straight to the boss defeat jingle.
 
 ```
+MusicAPI.StartSatanBossState(string|boolean start_jingle, string theme_inactive, string theme_phase1, string theme_phase2, string end_jingle)
+```
+
+```
 MusicAPI.StartMegaSatanBossState(string|boolean start_jingle, string theme_inactive, string theme_main, string end_jingle)
+```
+
+```
+MusicAPI.StartDogmaBossState(string|boolean intro_theme, theme_main, end_jingle)
 ```
