@@ -2,7 +2,7 @@
 
 ### How it works (Reading these might help with figuring out the API)
 * Data structure
-* The Music enum
+* [The Music enum](/TazTxUK/MusicModCallback/wiki/The-Music-enum)
 * How MusicAPI tracks work
 * How MusicAPI states work
 
