@@ -3,7 +3,6 @@
 Access API functions either by using the `MusicAPI` global table, or by using `require("scripts.musicapi.api")`. If you are using the V1 legacy functions, use the `MMC` global table.
 
 ### How it works (Reading these might help with figuring out the API)
-* Data structure
 * [The Music enum](/TazTxUK/MusicModCallback/wiki/The-Music-enum)
 * How MusicAPI tracks work
 * How MusicAPI states work
