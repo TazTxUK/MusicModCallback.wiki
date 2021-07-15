@@ -1,4 +1,4 @@
-**IMPORTANT:** These have been copied directly from the V1 documentation, and may not work perfectly. This page exists only to help people who have already written their mod to use the V1 api. Do NOT use this if you can help it.
+**IMPORTANT:** These have been copied directly from the V1 documentation, and may not work perfectly. This page exists only to help people who have already written their mod to use the V1 API. Do NOT use these functions if you can help it.
 
 ***
 
