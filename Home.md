@@ -7,6 +7,10 @@ Access API functions either by using the `MusicAPI` global table, or by using `r
 * [How MusicAPI tracks work](/TazTxUK/MusicModCallback/wiki/How-MusicAPI-tracks-work)
 * [How MusicAPI states work](/TazTxUK/MusicModCallback/wiki/How-MusicAPI-states-work)
 
+### Name Reference
+* Track Names
+* Flag Names
+
 ### Useful functions
 * Setting a custom jingle track, main track and end jingle for a boss
 * Adding custom music to special rooms
