@@ -24,3 +24,5 @@ In `tracks.lua`, `JINGLE_TREASURE_ROOM` is defined as follows:
   * 1 = If another track is played while this jingle is playing (say the player enters another room), and said track is the same as the one already queued, then the jingle will continue.
   * 2 = Any track that attempts to play while this jingle is playing will be queued after the jingle, rather than playing straight away. Used for the game start jingle.
 * The `FadeSpeed` key determines how quickly the music fades in. If no value is given, it is assumed to be 0.08. Giving a value of 1 or more means it does not fade, and rather plays at full volume instantly.
+
+To add your own track for use with MusicAPI, simply create a table like above (you may omit any of these keys, and a default value will be used), and use the `MusicAPI.AddTrack(track_name, track_table)` function to add it.
