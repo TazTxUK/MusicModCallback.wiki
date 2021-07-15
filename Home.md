@@ -7,11 +7,11 @@
 * How MusicAPI states work
 
 ### Useful functions
-Setting a custom jingle track, main track and end jingle for a boss
-Adding custom music to special rooms
-Adding multiple music IDs to one track
-Getting the room/floor's intended track
-Legacy functions (MMC)
+* Setting a custom jingle track, main track and end jingle for a boss
+* Adding custom music to special rooms
+* Adding multiple music IDs to one track
+* Getting the room/floor's intended track
+* Legacy functions (MMC)
 
 ### Callbacks
 * OnPlay
