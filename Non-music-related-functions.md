@@ -1,7 +1,10 @@
 # Non-music related functions
 These help MusicAPI figure out what track should be played, and can be used by anyone.
 
-`MusicAPI.GetDimension()`
+```
+MusicAPI.GetDimension()
+```
+
 Returns the current dimension, as this function is missing from the standard Isaac modding API.
 
 Return values:
