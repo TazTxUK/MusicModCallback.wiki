@@ -26,3 +26,7 @@ In `tracks.lua`, `JINGLE_TREASURE_ROOM` is defined as follows:
 * The `FadeSpeed` key determines how quickly the music fades in. If no value is given, it is assumed to be 0.08. Giving a value of 1 or more means it does not fade, and rather plays at full volume instantly.
 
 To add your own track for use with MusicAPI, simply create a table like above (you may omit any of these keys, and a default value will be used), and use the `MusicAPI.AddTrack(track_name, track_table)` function to add it.
+
+***
+
+When the game wants to put a track in the queue, it will look to see if it has a music ID. If it doesn't, it will fallback to another track (what it falls back on is situation dependent). If it does, it will run it through OnTrack callbacks, and then finally add it.
