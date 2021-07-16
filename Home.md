@@ -1,6 +1,6 @@
 # MusicAPI V3 Function Reference
 
-Access API functions either by using the `MusicAPI` global table, or by using `require("scripts.musicapi.api")`. If you are using the V1 legacy functions, use the `MMC` global table.
+Access API functions either by using the `MusicAPI` global table, or by using `local MusicAPI = require("scripts.musicapi.api")`. If you are using the V1 legacy functions, use the `MMC` global table, or by using `local MMC = require("scripts.musicapi.legacy")`.
 
 ### How it works (Reading these first might help with figuring out the API)
 * [The Music enum](/TazTxUK/MusicModCallback/wiki/The-Music-enum)
@@ -13,7 +13,7 @@ Access API functions either by using the `MusicAPI` global table, or by using `r
 
 ### Useful functions
 * Setting a custom jingle track, main track and end jingle for a boss
-* Adding custom music to special rooms
+* Adding custom music to any special room
 * Adding multiple music IDs to one track
 * Getting the room/floor's intended track
 * Other track functions
