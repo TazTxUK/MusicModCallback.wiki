@@ -21,6 +21,7 @@ Access API functions either by using the `MusicAPI` global table, or by using `l
 * [Non-music related functions](/TazTxUK/MusicModCallback/wiki/Non-music-related-functions)
 
 ### Callbacks
+* What to use and when to use it
 * OnPlay
 * OnTrack
 * OnMusic
