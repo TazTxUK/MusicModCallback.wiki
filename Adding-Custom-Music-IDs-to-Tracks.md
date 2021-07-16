@@ -7,7 +7,7 @@ There are two methods for adding music IDs to tracks. Adding the IDs into the tr
 ```lua
 MusicAPI.TrackAddMusic(string track_name, Music ...)
 ```
-Any IDs given from the 2nd argument on will be added to the track with the given **track_name**. Added means that existing IDs still remain, and the API will choose an ID at random.
+Any IDs given from the 2nd argument on will be added to the track with the given **track_name**. Added means that existing IDs still remain, and the API will choose an ID at random. Adding a music ID that the track already has will do nothing.
 
 ```lua
 MusicAPI.TrackSetMusic(string track_name, Music ...)
