@@ -43,4 +43,9 @@ local j2 = Isaac.GetMusicIdByName("treasure jingle extra 2")
 local j3 = Isaac.GetMusicIdByName("treasure jingle extra 3")
 MusicAPI.TrackAddMusic("JINGLE_TREASURE_ROOM", j1, j2, j3)
 ```
-Everytime the player goes into a treasure room for the first time, they could hear the normal game's jingles, or the extra ones added here.
+Everytime the player goes into a treasure room for the first time, they could hear the normal game's jingles, or the extra ones added here. If the modder wants to fully replace them instead, they could do
+```lua
+MusicAPI.TrackRemoveMusic("JINGLE_TREASURE_ROOM", Music.MUSIC_JINGLE_TREASUREROOM_ENTRY_0, Music.MUSIC_JINGLE_TREASUREROOM_ENTRY_1, Music.MUSIC_JINGLE_TREASUREROOM_ENTRY_2, Music.MUSIC_JINGLE_TREASUREROOM_ENTRY_3)
+MusicAPI.TrackAddMusic("JINGLE_TREASURE_ROOM", j1, j2, j3)
+```
+You could also use `MusicAPI.TrackSetMusic`, however that would remove modded jingles added by others. For the most compatability, use `MusicAPI.TrackRemoveMusic` and `MusicAPI.TrackAddMusic`.
