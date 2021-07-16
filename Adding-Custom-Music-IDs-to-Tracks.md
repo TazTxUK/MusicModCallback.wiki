@@ -27,7 +27,7 @@ Resets the Music IDs for the track to be what they were when the track was first
 ## Using callbacks
 
 Here's an example showing the replacement of the secret room jingle.
-```
+```lua
 MusicAPI.AddOnMusicCallback(function(track_name, music_id)
         if track_name == "JINGLE_SECRET_ROOM" then
                 return Isaac.GetMusicIdByName("my custom jingle")
