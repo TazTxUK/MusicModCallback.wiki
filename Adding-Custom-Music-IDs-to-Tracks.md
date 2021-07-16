@@ -49,3 +49,19 @@ MusicAPI.TrackRemoveMusic("JINGLE_TREASURE_ROOM", Music.MUSIC_JINGLE_TREASUREROO
 MusicAPI.TrackAddMusic("JINGLE_TREASURE_ROOM", j1, j2, j3)
 ```
 You could also use `MusicAPI.TrackSetMusic`, however that would remove modded jingles added by others. For the most compatability, use `MusicAPI.TrackRemoveMusic` and `MusicAPI.TrackAddMusic`.
+
+Here's an example using a callback.
+```lua
+local myJingles = {
+        Isaac.GetMusicIdByName("treasure jingle extra 1"),
+        Isaac.GetMusicIdByName("treasure jingle extra 2"),
+        Isaac.GetMusicIdByName("treasure jingle extra 3")
+}
+
+MusicAPI.AddOnMusicCallback(function(track_name, music_id)
+        if math.random(1,5) == 5 then
+                -- A 1 in 5 chance of playing a custom jingle
+                return myJingles[math.random(#myJingles)]
+        end
+end, "JINGLE_TREASURE_ROOM")
+```
