@@ -34,3 +34,13 @@ MusicAPI.AddOnMusicCallback(function(track_name, music_id)
         end
 end)
 ```
+
+## Examples
+Let's say one wants to make a mod that adds additional jingles for the treasure room. The treasure room jingle track is called `"JINGLE_TREASURE_ROOM"`, and the jingles have been added to music.xml with the names: treasure jingle extra 1, trasure jingle extra 2, etc. To add them all to the track, one would do:
+```lua
+local j1 = Isaac.GetMusicIdByName("treasure jingle extra 1")
+local j2 = Isaac.GetMusicIdByName("treasure jingle extra 2")
+local j3 = Isaac.GetMusicIdByName("treasure jingle extra 3")
+MusicAPI.TrackAddMusic(string track_name, j1, j2, j3)
+```
+Everytime the player goes into a treasure room for the first time, they could hear the normal game's jingles, or the extra ones added here.
