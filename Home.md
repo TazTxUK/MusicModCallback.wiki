@@ -13,8 +13,7 @@ Access API functions either by using the `MusicAPI` global table, or by using `l
 
 ### Useful functions
 * Setting a custom jingle track, main track and end jingle for a boss
-* Adding custom music to any special room
-* Adding multiple music IDs to one track
+* [Adding custom music IDs to tracks](/TazTxUK/MusicModCallback/wiki/Adding-Custom-Music-IDs-to-Tracks)
 * Getting the room/floor's intended track
 * Other track functions
 * [State functions](/TazTxUK/MusicModCallback/wiki/State-functions)
