@@ -61,3 +61,11 @@ MusicAPI.AddOnMusicCallback(function(track, musicID)
         end
 end)
 ```
+
+## OnPlay
+**OnPlay** callbacks are run when a music ID is played. Use these if you want to know what's playing, and when it happens. Returning values here does nothing.
+```lua
+MusicAPI.AddOnPlayCallback(function(track, musicID)
+        Isaac.ConsoleOutput("Now playing:\n Track: "..track.."\n ID: "..musicID.."\n")
+end)
+```
