@@ -6,7 +6,7 @@ There are 3 main callback types (not including legacy)
 
 If you ever have trouble figuring out what tracks to look out for, type
 ```
->lua MusicAPI.ShowDebugInfo = true
+lua MusicAPI.ShowDebugInfo = true
 ```
 in the console, and the text under **MusicAPI Queue** will show you what tracks are playing.
 
