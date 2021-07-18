@@ -69,3 +69,4 @@ MusicAPI.AddOnPlayCallback(function(track, musicID)
         Isaac.ConsoleOutput("Now playing:\n Track: "..track.."\n ID: "..musicID.."\n")
 end)
 ```
+![](https://i.imgur.com/raCTvOA.png)
