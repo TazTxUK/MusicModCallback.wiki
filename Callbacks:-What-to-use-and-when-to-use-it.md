@@ -18,5 +18,9 @@ MusicAPI.AddTrack("JINGLE_GOLDEN_SHOP", {
         Flags = {"JINGLE", "MY_CUSTOM_FLAG"}
 })
 
-MusicAPI.AddOnTrackCallback() --TODO
+MusicAPI.AddOnTrackCallback(function(track, state)
+        if track == "ROOM_SHOP" and RoomIsGoldenShop() then --RoomIsGoldenShop defined somewhere else in the mod
+                return "ROOM_GOLDEN_SHOP"
+        end
+end)
 ```
