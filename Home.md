@@ -2,6 +2,8 @@
 
 Access API functions either by using the `MusicAPI` global table, or by using `local MusicAPI = require("scripts.musicapi.api")`. If you are using the V1 legacy functions, use the `MMC` global table, or by using `local MMC = require("scripts.musicapi.legacy")`.
 
+The docs aren't finished, so some pages haven't been written yet.
+
 ### How it works (Reading these first might help with figuring out the API)
 * [The Music enum](/TazTxUK/MusicModCallback/wiki/The-Music-enum)
 * [How MusicAPI tracks work](/TazTxUK/MusicModCallback/wiki/How-MusicAPI-tracks-work)
@@ -13,7 +15,7 @@ Access API functions either by using the `MusicAPI` global table, or by using `l
 ### Useful functions
 * Setting a custom jingle track, main track and end jingle for a boss *(TODO)*
 * [Adding custom music IDs to tracks](/TazTxUK/MusicModCallback/wiki/Adding-Custom-Music-IDs-to-Tracks)
-* Getting the room/floor's intended track
+* Getting the room/floor's intended track *(TODO)*
 * Other track functions *(TODO)*
 * [State functions](/TazTxUK/MusicModCallback/wiki/State-functions)
 * [Legacy functions](/TazTxUK/MusicModCallback/wiki/Legacy-functions)
