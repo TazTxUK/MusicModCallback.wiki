@@ -4,7 +4,7 @@ There are 3 main callback types (not including legacy)
 * OnMusic
 * OnPlay
 
-If you ever have trouble figuring out what tracks to use, type
+If you ever have trouble figuring out what tracks to look out for, type
 ```
 >lua MusicAPI.ShowDebugInfo = true
 ```
