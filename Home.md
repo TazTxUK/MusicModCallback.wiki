@@ -11,17 +11,17 @@ Access API functions either by using the `MusicAPI` global table, or by using `l
 * [Track Names (Repentance)](/TazTxUK/MusicModCallback/wiki/Track-Names-(Repentance))
 
 ### Useful functions
-* Setting a custom jingle track, main track and end jingle for a boss
+* Setting a custom jingle track, main track and end jingle for a boss *(TODO)*
 * [Adding custom music IDs to tracks](/TazTxUK/MusicModCallback/wiki/Adding-Custom-Music-IDs-to-Tracks)
 * Getting the room/floor's intended track
-* Other track functions
+* Other track functions *(TODO)*
 * [State functions](/TazTxUK/MusicModCallback/wiki/State-functions)
 * [Legacy functions](/TazTxUK/MusicModCallback/wiki/Legacy-functions)
 * [Non-music related functions](/TazTxUK/MusicModCallback/wiki/Non-music-related-functions)
 
 ### Callbacks
 * [What to use and when to use it](/TazTxUK/MusicModCallback/wiki/Callbacks:-What-to-use-and-when-to-use-it)
-* OnPlay
-* OnTrack
-* OnMusic
-* Legacy
+* OnPlay *(TODO)*
+* OnTrack *(TODO)*
+* OnMusic *(TODO)*
+* Legacy *(TODO)*
