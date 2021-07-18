@@ -4,9 +4,28 @@ There are 3 main callback types (not including legacy)
 * OnMusic
 * OnPlay
 
+## OnTrack
 **OnTrack** callbacks are called when adding a track to the queue. They are useful if you want to switch out one track for another. For example, let's say you add a new special room type that has a chance of replacing a shop (let's call it a golden shop). You would add a new track for your room, and then add a callback that looks for the track "ROOM_SHOP" and replaces it with the one you added. (You can call the track whatever you want, it may even be a good idea to put your username or your mod's name in it.)
 
-In the example below, I'm also going to add a jingle for the first visit, like a treasure room.
+Below are some examples using this callback. Returning nil in these callbacks means you do not want to change the track, and continue to other callbacks.
+```lua
+MusicAPI.AddTrack("ROOM_GOLDEN_SHOP", {
+        Music = Isaac.GetMusicIdByName("custom golden shop theme"),
+        Flags = {"ROOM", "MY_CUSTOM_FLAG"}
+})
+
+MusicAPI.AddOnTrackCallback(function(track, state)
+        if track == "ROOM_SHOP" and RoomIsGoldenShop() then --RoomIsGoldenShop defined somewhere else in the mod
+                return "ROOM_GOLDEN_SHOP"
+        end
+end)
+```
+By default, if you return a new track then further callbacks will stop. You can allow further callbacks to run by returning true after the track, like so:
+```lua
+return "ROOM_GOLDEN_SHOP", true
+```
+
+Here's another example, but I add a jingle if the player visits a golden shop for the first time. Multiple tracks have to be encased in a table.
 ```lua
 MusicAPI.AddTrack("ROOM_GOLDEN_SHOP", {
         Music = Isaac.GetMusicIdByName("custom golden shop theme"),
@@ -20,7 +39,11 @@ MusicAPI.AddTrack("JINGLE_GOLDEN_SHOP", {
 
 MusicAPI.AddOnTrackCallback(function(track, state)
         if track == "ROOM_SHOP" and RoomIsGoldenShop() then --RoomIsGoldenShop defined somewhere else in the mod
-                return "ROOM_GOLDEN_SHOP"
+                if Game():GetRoom():IsFirstVisit() then
+                        return {"JINGLE_GOLDEN_SHOP", "ROOM_GOLDEN_SHOP"}
+                else
+                        return "ROOM_GOLDEN_SHOP"
+                end
         end
 end)
 ```
